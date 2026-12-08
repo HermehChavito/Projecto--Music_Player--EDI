@@ -1,0 +1,126 @@
+.barra-topo{
+    -fx-background-color: #FFD2AD6D;
+    -fx-padding: 12 20 12 20;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #FF583903;
+}
+
+.img-logo{
+    -fx-fit-height: 40px;
+}
+
+.titulo-app{
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b2118;
+    -fx-font-size: 18px;
+}
+
+.campo-pesquisa{
+    -fx-background: #fbf6ef;
+    -fx-text-fill: #2b2118;
+    -fx-prompt-text-fill: #8a7867;
+    -fx-background-radius: 0 8 8 0;
+    -fx-border-color: #dfd0be;
+    -fx-border-radius: 0 8 8 0;
+    -fx-padding: 5 16 8 16;
+    -fx-font-size: 12px;
+}
+
+.btn-pesquisar{
+    -fx-background-color: #fbf6ef;
+    -fx-border-color: #dfd0be;
+    -fx-border-radius: 8 0 0 8;
+}
+
+.img-lupa{
+    -fx-fit-height: 20px;
+}
+
+.menu-lateral{
+    -fx-background-color: #f4ece1;
+}
+
+.icon-btn-menu{
+    -fx-fit-height: 20px;
+}
+
+.btn-menu{
+    -fx-background-color: #f4ece1;
+    -fx-label-padding: 5;
+    -fx-padding: 10 0 10 10;
+    -fx-font-size: 15px;
+}
+
+.btn-menu:hover{
+    -fx-background-color: #FFC1974F;
+    -fx-border-radius: 10;
+}
+
+.barra-inferior{
+    -fx-background-color: #FFD2AD6D;
+    -fx-max-width: 1024px;
+}
+
+.img-capa{
+    -fx-border-radius: 10px;
+    -fx-fit-width: 100px;
+}
+
+.slider-progresso {
+    -fx-pref-height: 20;
+    -fx-cursor: hand;
+}
+
+.slider-progresso .track { /* barra horizontal que o cursor desliza */
+    -fx-background-color: #d8c3ab;
+}
+
+/* o trecho preenchido */
+/*
+.slider-progresso .colored-track { 
+    -fx-background-color: #5a3a1e;
+    -fx-pref-height: 6;
+}*/
+
+.slider-progresso .thumb { /* a bolinha */
+    -fx-background-color: #2b2623;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 13;
+    -fx-pref-height: 13;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 4, 0, 0, 1); /* Sombra suave */
+}
+
+.slider-progresso .thumb:hover {
+    -fx-background-color: #5a3a1e;
+    -fx-scale-x: 1.12; /* Aumenta levemente na horizontal (12%) */
+    -fx-scale-y: 1.12;
+}
+
+.btn-pause--play{
+    -fx-background-color: #5a3a1e;
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+}
+
+.btn-pause--play:hover{
+    -fx-background-color: #463e39;
+}
+
+.btn-controle {
+    -fx-background-color: #FFD2AD6D;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-padding: 10;
+}
+
+.btn-controle:hover {
+    -fx-background-color: #e6d2b8;
+}
+
+.btn-controle:pressed {
+    -fx-background-color: #5a3a1e;
+    -fx-text-fill: #ffffff;
+}
+
