@@ -1,14 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 
-<fx:root id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" type="AnchorPane" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/27.0.1.1" fx:controller="InicioController">
-    <stylesheets>
-        <URL value="@principal.css" />
-    </stylesheets>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Label layoutX="255.0" layoutY="159.0" text="Ínicio" />
+      <Label text="Musicas recentes" />
+      <HBox prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/capa-generica.jpg" />
+               </image>
+            </ImageView>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Label text="Good Vibes" />
+                  <Label text="Unknown Artist" />
+                  <HBox maxWidth="70.0" minWidth="70.0" prefHeight="20.0" prefWidth="70.0" styleClass="duracao" stylesheets="@estilo.css">
+                     <children>
+                        <Label style="-fx-color: #fff;" text="3:45" textFill="WHITE">
+                           <graphic>
+                              <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../img/musica%202.png" />
+                                 </image>
+                              </ImageView>
+                           </graphic>
+                        </Label>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <Button mnemonicParsing="false" text="Button" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="400.0" style="-fx-background-color: #FFD2AD6D;">
+               <children>
+                  <Label text="Playlist 1" />
+                  <HBox prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #fff;">
+                     <children>
+                        <ImageView fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../img/capa-generica.jpg" />
+                           </image>
+                        </ImageView>
+                        <VBox prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Minhas Músicas" />
+                              <Label text="48 faixas" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="1.0" right="1.0" />
+               </padding>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="400.0" style="-fx-background-color: #FFD2AD6D;">
+               <children>
+                  <Label text="Playlist 2" />
+                  <HBox prefHeight="100.0" prefWidth="200.0" style="-fx-background-color: #fff;">
+                     <children>
+                        <ImageView fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../img/capa-generica.jpg" />
+                           </image>
+                        </ImageView>
+                        <VBox prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label text="Relaxando" />
+                              <Label text="32 faixas" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="1.0" right="1.0" />
+               </padding>
+            </VBox>
+         </children>
+      </HBox>
    </children>
-</fx:root>
+</VBox>

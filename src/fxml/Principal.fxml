@@ -96,7 +96,7 @@
             </VBox>
          </children>
       </HBox>
-      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" style="-fx-max-width: 1024;" styleClass="barra-inferior" stylesheets="@estilo.css">
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="1000.0" styleClass="barra-inferior" stylesheets="@estilo.css">
          <children>
             <HBox maxWidth="502.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="111.0" prefWidth="300.0" spacing="30.0" style="-fx-max-width: 500;" stylesheets="@estilo.css">
                <children>
@@ -124,7 +124,7 @@
                   </VBox>
                </children>
             </HBox>
-            <VBox prefHeight="111.0" prefWidth="200.0" spacing="5.0">
+            <VBox prefHeight="111.0" prefWidth="200.0" spacing="5.0" stylesheets="@estilo.css">
                <children>
                   <Slider maxWidth="200.0" minWidth="200.0" prefWidth="200.0" styleClass="slider-progresso" stylesheets="@estilo.css" />
                   <HBox prefHeight="62.0" prefWidth="100.0" spacing="137.0" stylesheets="@estilo.css">
@@ -140,9 +140,9 @@
             </VBox>
             <HBox alignment="TOP_CENTER" prefHeight="83.0" prefWidth="200.0" spacing="10.0" stylesheets="@estilo.css">
                <children>
-                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="btn-avançar--recuar" stylesheets="@estilo.css" text="Button">
+                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="btn-controle" stylesheets="@estilo.css" text="Button">
                      <graphic>
-                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-avançar--recuar">
+                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-controle">
                            <image>
                               <Image url="@../img/recuar.png" />
                            </image>
@@ -164,9 +164,9 @@
                         <Cursor fx:constant="HAND" />
                      </cursor>
                   </Button>
-                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" text="Button">
+                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="btn-controle" stylesheets="@estilo.css" text="Button">
                      <graphic>
-                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-avançar--recuar">
+                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-controle">
                            <cursor>
                               <Cursor fx:constant="HAND" />
                            </cursor>
@@ -179,6 +179,23 @@
                </children>
                <padding>
                   <Insets top="25.0" />
+               </padding>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/volume.png" />
+                     </image>
+                  </ImageView>
+                  <Slider styleClass="slider-volume" stylesheets="@estilo.css">
+                     <HBox.margin>
+                        <Insets top="6.0" />
+                     </HBox.margin>
+                  </Slider>
+               </children>
+               <padding>
+                  <Insets left="60.0" top="30.0" />
                </padding>
             </HBox>
          </children>

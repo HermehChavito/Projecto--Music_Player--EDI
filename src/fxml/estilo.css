@@ -58,7 +58,9 @@
 
 .barra-inferior{
     -fx-background-color: #FFD2AD6D;
-    -fx-max-width: 1024px;
+    -fx-padding: 12 20 12 20;
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: #FF583903;
 }
 
 .img-capa{
@@ -66,7 +68,7 @@
     -fx-fit-width: 100px;
 }
 
-.slider-progresso {
+.slider-progresso, .slider-volume {
     -fx-pref-height: 20;
     -fx-cursor: hand;
 }
@@ -82,7 +84,15 @@
     -fx-pref-height: 6;
 }*/
 
-.slider-progresso .thumb { /* a bolinha */
+.slider-progresso .thumb{ /* a bolinha */
+    -fx-background-color: #2b2623;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 13;
+    -fx-pref-height: 13;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 4, 0, 0, 1); /* Sombra suave */
+}
+
+.slider-volume .thumb{
     -fx-background-color: #2b2623;
     -fx-background-radius: 50%;
     -fx-pref-width: 13;
@@ -108,11 +118,8 @@
 
 .btn-controle {
     -fx-background-color: #FFD2AD6D;
-    -fx-background-radius: 10;
-    -fx-border-radius: 10;
     -fx-border-width: 1;
-    -fx-cursor: hand;
-    -fx-padding: 10;
+    -fx-cursor: hand;   
 }
 
 .btn-controle:hover {
@@ -124,3 +131,7 @@
     -fx-text-fill: #ffffff;
 }
 
+.duracao{
+    -fx-background-color:  #5a3a1e;
+    -fx-border-radius: 10%;
+}
