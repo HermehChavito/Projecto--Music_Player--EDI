@@ -81,13 +81,6 @@
     -fx-background-color: #d8c3ab;
 }
 
-/* o trecho preenchido */
-/*
-.slider-progresso .colored-track { 
-    -fx-background-color: #5a3a1e;
-    -fx-pref-height: 6;
-}*/
-
 .slider-progresso .thumb{ /* a bolinha */
     -fx-background-color: #2b2623;
     -fx-background-radius: 50%;
