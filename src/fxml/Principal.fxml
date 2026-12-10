@@ -9,10 +9,11 @@
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<fx:root minHeight="560.0" minWidth="860.0" prefHeight="700.0" prefWidth="1024.0" stylesheets="@estilo.css" type="VBox" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="PrincipalController">
+<VBox minHeight="560.0" minWidth="860.0" prefHeight="700.0" prefWidth="1024.0" stylesheets="@estilo.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PrincipalController">
    <children>
       <HBox prefHeight="100.0" prefWidth="200.0" styleClass="barra-topo" stylesheets="@estilo.css">
          <children>
@@ -50,7 +51,7 @@
          <children>
             <VBox fillWidth="false" maxHeight="600.0" maxWidth="190.0" minWidth="190.0" prefHeight="400.0" prefWidth="190.0" styleClass="menu-lateral" stylesheets="@estilo.css">
                <children>
-                  <Button id="btnInicio" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" prefWidth="200.0" style="-fx-background-color: #FF7B4412;" styleClass="btn-menu" stylesheets="@estilo.css" text="Ínicio" textOverrun="CLIP">
+                  <Button id="btnInicio" fx:id="btnInicio" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirInicio" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Ínicio" textOverrun="CLIP">
                      <graphic>
                         <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
                            <image>
@@ -59,10 +60,10 @@
                         </ImageView>
                      </graphic>
                      <cursor>
-                        <Cursor fx:constant="DEFAULT" />
+                        <Cursor fx:constant="HAND" />
                      </cursor>
                   </Button>
-                  <Button id="btnMusicas" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Músicas">
+                  <Button id="btnMusicas" fx:id="btnMusicas" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirMusica" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Músicas">
                      <graphic>
                         <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
                            <image>
@@ -70,8 +71,11 @@
                            </image>
                         </ImageView>
                      </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
                   </Button>
-                  <Button id="btnPlaylist" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="PlayList">
+                  <Button id="btnPlaylist" fx:id="btnPlaylist" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirPlaylist" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="PlayList">
                      <graphic>
                         <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
                            <image>
@@ -79,8 +83,11 @@
                            </image>
                         </ImageView>
                      </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
                   </Button>
-                  <Button id="btnDefinicoes" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Definições">
+                  <Button id="btnDefinicoes" fx:id="btnDefinicoes" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirDefinicoes" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Definições">
                      <graphic>
                         <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
                            <image>
@@ -88,12 +95,16 @@
                            </image>
                         </ImageView>
                      </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
                   </Button>
                </children>
                <padding>
                   <Insets top="10.0" />
                </padding>
             </VBox>
+            <StackPane fx:id="conteudoCentro" prefHeight="150.0" prefWidth="835.0" stylesheets="@estilo.css" />
          </children>
       </HBox>
       <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="1000.0" styleClass="barra-inferior" stylesheets="@estilo.css">
@@ -204,4 +215,4 @@
          </padding>
       </HBox>
    </children>
-</fx:root>
+</VBox>

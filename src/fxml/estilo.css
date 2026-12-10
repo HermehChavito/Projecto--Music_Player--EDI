@@ -51,6 +51,10 @@
     -fx-font-size: 15px;
 }
 
+.menu-ativo {
+    -fx-background-color:  #FFC1974F;
+}
+
 .btn-menu:hover{
     -fx-background-color: #FFC1974F;
     -fx-border-radius: 10;

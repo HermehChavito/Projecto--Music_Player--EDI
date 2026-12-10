@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox minHeight="560.0" minWidth="860.0" prefHeight="700.0" prefWidth="1024.0" stylesheets="@estilo.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PrincipalController">
+   <children>
+      <HBox prefHeight="100.0" prefWidth="200.0" styleClass="barra-topo" stylesheets="@estilo.css">
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="img-logo">
+               <image>
+                  <Image url="@../img/logo.png" />
+               </image>
+            </ImageView>
+            <Label alignment="TOP_LEFT" contentDisplay="BOTTOM" prefHeight="27.0" prefWidth="150.0" styleClass="titulo-app" stylesheets="@estilo.css" text="Music Player" textFill="#a16d39">
+               <HBox.margin>
+                  <Insets left="15.0" top="10.0" />
+               </HBox.margin>
+               <font>
+                  <Font size="18.0" />
+               </font></Label>
+            <Button mnemonicParsing="false" prefHeight="32.5" styleClass="btn-pesquisar" stylesheets="@estilo.css">
+               <graphic>
+                  <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="img-lupa">
+                     <image>
+                        <Image url="@../img/lupa.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <HBox.margin>
+                  <Insets left="400.0" />
+               </HBox.margin>
+            </Button>
+            <TextField prefHeight="10.0" prefWidth="400.0" promptText="Pesquisar musicas e playlists ..." styleClass="campo-pesquisa" stylesheets="@estilo.css" />
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+      </HBox>
+      <HBox prefHeight="438.0" prefWidth="1024.0" styleClass="corpo-principal" stylesheets="@estilo.css" VBox.vgrow="ALWAYS">
+         <children>
+            <VBox fillWidth="false" maxHeight="600.0" maxWidth="190.0" minWidth="190.0" prefHeight="400.0" prefWidth="190.0" styleClass="menu-lateral" stylesheets="@estilo.css">
+               <children>
+                  <Button id="btnInicio" fx:id="btnInicio" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirInicio" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Ínicio" textOverrun="CLIP">
+                     <graphic>
+                        <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
+                           <image>
+                              <Image url="@../img/inicio.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <Button id="btnMusicas" fx:id="btnMusicas" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirMusica" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Músicas">
+                     <graphic>
+                        <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
+                           <image>
+                              <Image url="@../img/musica.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <Button id="btnPlaylist" fx:id="btnPlaylist" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirPlaylist" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="PlayList">
+                     <graphic>
+                        <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
+                           <image>
+                              <Image url="@../img/playlist.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <Button id="btnDefinicoes" fx:id="btnDefinicoes" alignment="TOP_LEFT" graphicTextGap="20.0" mnemonicParsing="false" onAction="#abrirDefinicoes" prefWidth="200.0" styleClass="btn-menu" stylesheets="@estilo.css" text="Definições">
+                     <graphic>
+                        <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="icon-btn-menu">
+                           <image>
+                              <Image url="@../img/definicoes.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+               </children>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+            </VBox>
+            <StackPane fx:id="conteudoCentro" prefHeight="150.0" prefWidth="835.0" stylesheets="@estilo.css" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="1000.0" styleClass="barra-inferior" stylesheets="@estilo.css">
+         <children>
+            <HBox maxWidth="502.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="111.0" prefWidth="300.0" spacing="30.0" style="-fx-max-width: 500;" stylesheets="@estilo.css">
+               <children>
+                  <ImageView fitHeight="200.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/capa-generica.jpg" />
+                     </image>
+                  </ImageView>
+                  <VBox fillWidth="false" maxWidth="200.0" minWidth="200.0" prefHeight="111.0" prefWidth="100.0" style="-fx-max-width: 100;" stylesheets="@estilo.css">
+                     <children>
+                        <Label text="Good Vibes">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <Label text="Unknown Artist">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <padding>
+                        <Insets top="30.0" />
+                     </padding>
+                  </VBox>
+               </children>
+            </HBox>
+            <VBox prefHeight="111.0" prefWidth="200.0" spacing="5.0" stylesheets="@estilo.css">
+               <children>
+                  <Slider maxWidth="200.0" minWidth="200.0" prefWidth="200.0" styleClass="slider-progresso" stylesheets="@estilo.css" />
+                  <HBox prefHeight="62.0" prefWidth="100.0" spacing="137.0" stylesheets="@estilo.css">
+                     <children>
+                        <Label text="01:24" />
+                        <Label text="03:45" />
+                     </children>
+                  </HBox>
+               </children>
+               <padding>
+                  <Insets top="30.0" />
+               </padding>
+            </VBox>
+            <HBox alignment="TOP_CENTER" prefHeight="83.0" prefWidth="200.0" spacing="10.0" stylesheets="@estilo.css">
+               <children>
+                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="btn-controle" stylesheets="@estilo.css" text="Button">
+                     <graphic>
+                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-controle">
+                           <image>
+                              <Image url="@../img/recuar.png" />
+                           </image>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+                  <Button contentDisplay="GRAPHIC_ONLY" graphicTextGap="0.0" maxHeight="50.0" maxWidth="50.0" minHeight="50.0" minWidth="50.0" mnemonicParsing="false" prefHeight="50.0" prefWidth="50.0" style="-fx-border-radius: none;" styleClass="btn-pause--play" stylesheets="@estilo.css" textAlignment="CENTER">
+                     <graphic>
+                        <ImageView fitHeight="40.0" fitWidth="40.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../img/pausar.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <Button maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="40.0" styleClass="btn-controle" stylesheets="@estilo.css" text="Button">
+                     <graphic>
+                        <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true" styleClass="btn-controle">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                           <image>
+                              <Image url="@../img/avançar.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+               <padding>
+                  <Insets top="25.0" />
+               </padding>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <ImageView fitHeight="30.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/volume.png" />
+                     </image>
+                  </ImageView>
+                  <Slider styleClass="slider-volume" stylesheets="@estilo.css">
+                     <HBox.margin>
+                        <Insets top="6.0" />
+                     </HBox.margin>
+                  </Slider>
+               </children>
+               <padding>
+                  <Insets left="60.0" top="30.0" />
+               </padding>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" />
+         </padding>
+      </HBox>
+   </children>
+</VBox>
