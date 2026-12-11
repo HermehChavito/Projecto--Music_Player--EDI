@@ -104,7 +104,10 @@
                   <Insets top="10.0" />
                </padding>
             </VBox>
-            <StackPane fx:id="conteudoCentro" prefHeight="150.0" prefWidth="835.0" stylesheets="@estilo.css" />
+            <StackPane fx:id="conteudoCentro" prefHeight="150.0" prefWidth="835.0" stylesheets="@estilo.css">
+               <children>
+                  <HBox prefHeight="400.0" prefWidth="900.0" />
+               </children></StackPane>
          </children>
       </HBox>
       <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="1000.0" styleClass="barra-inferior" stylesheets="@estilo.css">
