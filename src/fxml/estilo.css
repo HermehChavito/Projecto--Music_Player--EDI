@@ -132,3 +132,15 @@
     -fx-background-color:  #5a3a1e;
     -fx-border-radius: 10%;
 }
+
+/*
+.mainFxmlClass{
+    -fx-background-radius: 30px;
+   
+}
+*/
+
+
+.musicborder{
+        -fx-background-radius: 10px;
+}

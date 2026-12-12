@@ -81,13 +81,6 @@
     -fx-background-color: #d8c3ab;
 }
 
-/* o trecho preenchido */
-/*
-.slider-progresso .colored-track { 
-    -fx-background-color: #5a3a1e;
-    -fx-pref-height: 6;
-}*/
-
 .slider-progresso .thumb{ /* a bolinha */
     -fx-background-color: #2b2623;
     -fx-background-radius: 50%;
@@ -138,4 +131,16 @@
 .duracao{
     -fx-background-color:  #5a3a1e;
     -fx-border-radius: 10%;
+}
+
+/*
+.mainFxmlClass{
+    -fx-background-radius: 30px;
+   
+}
+*/
+
+
+.musicborder{
+        -fx-background-radius: 10px;
 }
