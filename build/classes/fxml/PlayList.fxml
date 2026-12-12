@@ -1,14 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="900.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PlayListController">
-    <stylesheets>
-        <URL value="@playlist.css" />
-    </stylesheets>
+
+<VBox maxHeight="-Infinity" maxWidth="1000.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Label layoutX="379.0" layoutY="165.0" text="PlayList" />
+      <Label prefHeight="17.0" prefWidth="70.0" text="Playlists">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <padding>
+            <Insets bottom="5.0" />
+         </padding>
+      </Label>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="6.0" style="-fx-background-color: #FFD2AD6D;">
+         <children>
+            <ImageView fitHeight="100.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/capa-generica.jpg" />
+               </image>
+            </ImageView>
+            <Button contentDisplay="CENTER" graphicTextGap="0.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="50.0" prefWidth="50.0" styleClass="btn--adicionar-playlist" stylesheets="@estilo.css" textFill="#b98f13">
+               <graphic>
+                  <ImageView fitHeight="60.0" fitWidth="60.0" opacity="0.99" pickOnBounds="true" preserveRatio="true" styleClass="img-adicionar">
+                     <image>
+                        <Image url="@../img/add.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <HBox.margin>
+                  <Insets left="40.0" top="20.0" />
+               </HBox.margin>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <VBox prefHeight="200.0" prefWidth="300.0" style="-fx-border-color: #000; -fx-border-width: 0px 0px 0px 3px;" stylesheets="@estilo.css">
+               <children>
+                  <Label minHeight="-Infinity" minWidth="-Infinity" prefHeight="30.0" prefWidth="200.0" text="Criar playlist">
+                     <font>
+                        <Font name="System Bold" size="20.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets bottom="5.0" right="6.0" top="7.0" />
+                     </VBox.margin>
+                     <padding>
+                        <Insets bottom="6.0" />
+                     </padding>
+                  </Label>
+                  <Label prefHeight="20.0" prefWidth="200.0" text="Adicione uma nova playlist ">
+                     <font>
+                        <Font name="Arial Unicode MS" size="14.0" />
+                     </font>
+                     <padding>
+                        <Insets left="3.0" />
+                     </padding>
+                  </Label>
+                  <Label text="para organizar as suas musicas">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+               <HBox.margin>
+                  <Insets left="40.0" />
+               </HBox.margin>
+               <padding>
+                  <Insets left="15.0" />
+               </padding>
+            </VBox>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+         <cursor>
+            <Cursor fx:constant="DEFAULT" />
+         </cursor>
+      </HBox>
+      <HBox prefHeight="90.0" prefWidth="900.0" spacing="520.0" style="-fx-background-color: #FFD2AD6D;">
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+         <children>
+            <HBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="90.0" prefWidth="300.0" spacing="20.0">
+               <children>
+                  <ImageView fitHeight="90.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/capa-generica.jpg" />
+                     </image>
+                  </ImageView>
+                  <VBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="200.0" style="-fx-border-color: #a19d96; -fx-border-width: 0px 0px 0px 2px;" stylesheets="@estilo.css">
+                     <children>
+                        <Label text="Minha playlist" />
+                        <Label text="24 musicas.b1h 32min" />
+                     </children>
+                     <padding>
+                        <Insets left="20.0" top="20.0" />
+                     </padding>
+                     <HBox.margin>
+                        <Insets bottom="5.0" top="5.0" />
+                     </HBox.margin>
+                  </VBox>
+               </children>
+            </HBox>
+            <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/more.png" />
+               </image>
+               <HBox.margin>
+                  <Insets top="30.0" />
+               </HBox.margin>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </ImageView>
+         </children>
+      </HBox>
    </children>
-</AnchorPane>
+   <padding>
+      <Insets left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
